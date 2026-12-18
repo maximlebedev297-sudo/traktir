@@ -1,0 +1,22 @@
+.header {display: flex;justify-content: space-between;align-items: center;padding: 0 30px;}
+.glavnay a {text-decoration: none;color: #d3cece;font-size: 16px;margin-left: 1100px;font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.menu a {text-decoration: none;color: rgb(211, 206, 206);font-size: 16px;margin-left: 20px;font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.reg a {text-decoration: none;color: #d3cece;font-size: 16px;margin-right: 40px;font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+header{position: fixed;background-color: rgb(122, 79, 50);top: 0;left: 0;z-index: 9999;height: 100px;width: 100%;}
+.p{padding-left: 50px;font-size: 20px;font-family: AA Gantel;color: rgb(245, 154, 69);}
+@font-face {font-family: AA Gantel;src: url(./fonts/Gantel/AA\ Gantel.otf);}
+.pp{padding-left: 50px;color: rgb(155, 116, 76);}
+.hist{padding-left: 10px; color: black;font-family: AA Gantel;}
+.text{font-family: AA Gantel; text-align: center;}
+.krgl{height: 100px; width: 100%;display: flex;}
+.kr{height: 100%; width: 25%; padding-left: 20px; background-color: rgb(230, 225, 217); }
+.kyx{border: 1px solid;height: 200px; width: 100%; background-color:  rgb(230, 225, 217);display: flex;}
+.kyxny{padding-left: 20px; font-size: 20px;}
+.avtor{padding-left: 20px; font-size: 25px; color:rgb(240, 122, 67);}
+footer{position: relative;left: 0;bottom: 0;background-color: rgb(63, 60, 60); width: 100%; height: 130px;}
+.ter{padding-left: 20px;font-family: AA Gantel; color: white;}
+.adres{padding-left: 20px;color: white;}
+.carta{width: 400px;height: 400px;}
+.reclama{background-image: url("Frame\ 1.png");width: 400px; height: 400px;}
+.aaaa{display:  flex;justify-content: center;gap: 50px;}
+.photo{display:  flex;gap: 30px;justify-content: center;}
